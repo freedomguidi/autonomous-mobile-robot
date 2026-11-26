@@ -40,7 +40,7 @@ RoboVerse/
 ## 🚀 Development Roadmap
 
 - [x] Step 0: Development Environment Setup
-- [ ] Step 1: ROS 2 Fundamentals
+- [x] Step 1: ROS 2 Fundamentals
 - [ ] Step 2: Robot Modeling
 - [ ] Step 3: Simulation and Robot Movement
 - [ ] Step 4: Obstacle Detection and Avoidance
